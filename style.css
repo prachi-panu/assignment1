@@ -1,0 +1,65 @@
+/* Reset default spacing */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    padding: 30px;
+    color: #333;
+}
+
+/* Main Heading */
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Section headings */
+h2{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Form styling */
+form{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Inputs and textarea */
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button{
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #667eea;
+    color: white;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #5a67d8;
+}
+
+/*
